@@ -15,7 +15,7 @@ Turning.setDestination(90f);
 ### `update()`
 The main method; needs to be called in a loop. Need to call `setDestination` first, to set up turn. Will turn the robot until it reaches the end, at which point it will stop. 
 
-**eg**
+**e.g.**
 
 ```
 //loop method in OpMode
