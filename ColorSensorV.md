@@ -1,0 +1,14 @@
+# ColorSensorV
+_No, I don't know why there's a "V" at the end._
+
+### `init(HardwareMap hardwareMap)`
+Initializes the color sensor and stuff. **You will need to pass the hardwareMap if you don't want any errors**
+
+### `switchSampling(boolean state)`
+Turns the sampling loop on or off. `true` will turn it on; `false` will turn it off. If the loop is off, values will not update!
+
+### `getColorInt()` 
+Returns the Android color integer. You can use `toString(colorInt,16)` to get the hex code from this.
+
+### isGold()`
+Will return whether the color sensor is currently looking at a Gold Mineral. (Values may need to be fine-tuned)
