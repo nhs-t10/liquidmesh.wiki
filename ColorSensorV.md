@@ -12,3 +12,17 @@ Returns the Android color integer. You can use `toString(colorInt,16)` to get th
 
 ### isGold()`
 Will return whether the color sensor is currently looking at a Gold Mineral. (Values may need to be fine-tuned)
+
+
+### Example
+
+```java
+ColorSensorV colorSensor = new ColorSensorV();
+
+void init() {
+    colorSensor.init(hardwareMap);
+    while(true) {
+        telemetry.addData("Color", Integer.toString(colorSensor.getColorInt(), 16));
+        telemetry.update();
+    }
+}
