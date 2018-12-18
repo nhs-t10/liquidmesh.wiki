@@ -3,7 +3,7 @@
 ### `setDestination(float degrees)`
 Sets the destination, in degrees from the OpMode start, that the robot will turn. 
 
-### `update()`
+### `update(imu)`
 The main method; needs to be called in a loop. Need to call `setDestination` first, to set up turn. Will turn the robot until it reaches the end, at which point it will stop. 
 
 ### Example
