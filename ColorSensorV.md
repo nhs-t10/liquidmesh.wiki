@@ -8,7 +8,7 @@ Initializes the color sensor and stuff. This will also start the sampling loop, 
 Turns the sampling loop on or off. `true` will turn it on; `false` will turn it off. If the loop is off, values will not update!
 
 ### `getColorInt()` 
-Returns the Android color integer. You can use `toString(colorInt,16)` to get the hex code from this.
+Returns the Android color integer. You can use `Integer.toString(colorInt,16)` to get the hex code from this.
 
 ### `isGold()`
 Will return a `boolean` representing whether the color sensor is currently looking at a Gold Mineral. (Values may need to be fine-tuned)
