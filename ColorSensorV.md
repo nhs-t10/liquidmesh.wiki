@@ -1,7 +1,7 @@
 # ColorSensorV
 _No, I don't know why there's a "V" at the end._
 
-### void `init(HardwareMap hardwareMap)`
+### `ColorSensorV(HardwareMap hardwareMap)`
 Initializes the color sensor and stuff. This will also start the sampling loop, so you won't need to call `switchSampling(true)` after it. **You will need to pass the hardwareMap if you don't want any errors**
 
 ### void `switchSampling(boolean state)`
@@ -20,10 +20,10 @@ Will return a bool representing whether the color sensor is currently looking at
 ### Example
 
 ```java
-ColorSensorV colorSensor = new ColorSensorV();
+ColorSensorV colorSensor;
 
 void init() {
-    colorSensor.init(hardwareMap);
+    colorSensor = new ColorSensorV(hardwareMap);
     while(true) {
         telemetry.addData("Color", colorSensor.getHexCode());
         telemetry.update();
