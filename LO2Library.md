@@ -1,4 +1,4 @@
-This describes the methods that our library class has.
+This describes the useful methods that our library class has.
 
 ## `String speedBar(double percent, int resolution)`
 `speedBar` will give you a ASCII-art (used lightly; it contains Unicode characters) loading bar. It can be used very generally; as a loading bar, as a throttle percentage (its original use), or a battery meter.
