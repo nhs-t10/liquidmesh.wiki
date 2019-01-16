@@ -12,5 +12,19 @@ This describes the methods that our library class has.
 ### **Example**
 ```java
 String halfwayDone = LO2Library.speedBar(0.5,10);
-//halfwayDone will be [████    ]
-````
+//halfwayDone will be "[████    ]"
+```
+
+## `String repeatString(String s, int n)`
+`repeatString` will repeat the `s` argument `n` times and return the result.
+### **Example**
+```java
+String isThatSarcastic = LO2Library.repeatString("ha",1);
+//isThatSarcastic will be "ha"
+String howFunny = LO2Library.repeatString("ha",2);
+//howFunny will be "haha"
+String ohThatsFunny = LO2Library.repeatString("ha",3);
+//ohThatsFunny will be "hahaha"
+String evilVillanLaugh = LO2Library.repeatString("ha",8);
+//evilVillanLaugh will be "hahahahahahahaha"
+```
