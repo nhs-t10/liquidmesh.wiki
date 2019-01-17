@@ -12,7 +12,7 @@ This describes the useful methods that our library class has.
 ### **Example**
 ```java
 String halfwayDone = LO2Library.speedBar(0.5,10);
-//halfwayDone will be "[████    ]"
+//halfwayDone will be "[█████     ]"
 ```
 
 ## `String repeatString(String s, int n)`
